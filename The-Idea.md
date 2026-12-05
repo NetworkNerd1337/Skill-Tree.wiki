@@ -19,7 +19,7 @@ supporting files the skill needs. The agent reads a one-page
 index of the skills in the tree, picks the one that matches the
 job, and loads only that skill.
 
-Nothing is installed. Nothing is registered. Adding a skill is
+Nothing gets installed and nothing gets registered. Adding a skill is
 copying a folder into the tree. Removing one is deleting the
 folder. Anyone who can write Markdown can write a skill.
 
