@@ -1,8 +1,7 @@
 # Roadmap
 
-These are ideas under consideration, not promises. The order
-below is roughly the order they would be tried, and any of
-them can be dropped if it turns out to be a bad idea.
+These are ideas, not promises. I'll try them roughly in this
+order, and I'll drop any that turn out to be bad ideas.
 
 ## Next
 
@@ -35,8 +34,8 @@ them can be dropped if it turns out to be a bad idea.
 ## Not planned
 
 - A registry or package manager for skills. Grafting is
-  copying a folder. That is the whole install story, and it
-  is staying that way.
+  copying a folder. That's the whole install story, and I
+  plan to keep it that way.
 - A runtime or server for skills. The filesystem is the
   runtime.
 - Paid skills or a marketplace. The tree is free.

@@ -1,8 +1,9 @@
 # Contributing
 
-Skill Tree is a small repo with a simple rule: a contribution
+Skill Tree is a small project with one rule: a contribution
 is a folder. If you can write clear instructions in Markdown,
-you can contribute.
+you can add a skill. Try it, break it, and tell me what
+happened.
 
 ## Adding a skill
 
@@ -33,15 +34,17 @@ need a version bump.
 
 ## Writing rules
 
-- Write in your own words. Do not copy text from other
-  projects' documentation, and do not paste in content written
-  by another tool and left unedited.
-- Plain language, direct orders to the agent. Short sentences.
-  Say what to do, in what order, and how to check the result.
-- Every claim a skill makes about a tool or a command should
-  be something you have actually run or checked.
-- No attribution lines in any file. The repo reads as one
-  project.
+- Write it in your own words, and test it on a real task
+  before you send it. A skill should read like it was written
+  by someone who actually uses it.
+- Plain language, direct orders to the agent, short
+  sentences. Say what to do, in what order, and how to check
+  the result.
+- If a skill makes a claim about a tool or a command, you
+  should have run it. If you have not checked it, say so in
+  the skill or leave it out.
+- Credit for ideas goes in the README, not inside skill
+  files.
 
 ## Pull requests
 
