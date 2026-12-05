@@ -70,4 +70,8 @@ never load it.
 The loading rules the agent follows are in
 [Loading Rules](Loading-Rules).
 
+Skill Tree adds a few frontmatter fields beyond the open Agent Skills
+specification. The differences, and why I kept them, are in
+[docs/FORMAT.md](../../docs/FORMAT.md#how-this-format-differs-from-the-agent-skills-specification).
+
 Next: [The Trunk](The-Trunk)
