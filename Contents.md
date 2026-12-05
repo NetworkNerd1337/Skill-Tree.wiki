@@ -10,6 +10,7 @@ Every page in this wiki, in reading order. Start at
 - [The Trunk](The-Trunk)
 - [Writing Your First Skill](Writing-Your-First-Skill)
 - [Loading Rules](Loading-Rules)
+- [Skills and MCP](Skills-and-MCP)
 - [Grafting Skills In](Grafting-Skills-In)
 - [Pruning Skills](Pruning-Skills)
 - [Example Skills](Example-Skills)

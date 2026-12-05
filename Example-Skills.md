@@ -1,8 +1,8 @@
 # Example Skills
 
-The tree ships with example skills: one per branch, each with a
-leaf. They are real skills, not placeholders. Use them, copy
-them as starting points for your own, or prune them out.
+The tree ships with example skills, each with a leaf. They are
+real skills, not placeholders. Use them, copy them as starting
+points for your own, or prune them out.
 
 ## network-diagram
 
@@ -14,6 +14,17 @@ every link is labeled before showing the result.
 
 - Skill: [network-diagram](../../skills/networking/network-diagram/SKILL.md)
 - Leaf: [mermaid-style.md](../../skills/networking/network-diagram/mermaid-style.md), the visual style template
+
+## network-inventory
+
+Branch: `networking`. Build a live inventory of devices and
+links from a connected network-inventory MCP server. It
+confirms the server is connected first, calls `list_devices`
+then `list_links`, marks gaps Unknown instead of guessing,
+and says so and stops when the server is not connected.
+
+- Skill: [network-inventory](../../skills/networking/network-inventory/SKILL.md)
+- Leaf: [mcp-config.example.json](../../skills/networking/network-inventory/mcp-config.example.json), the example client config for wiring the server up
 
 ## incident-report
 

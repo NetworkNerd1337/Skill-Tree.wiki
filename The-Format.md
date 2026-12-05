@@ -34,6 +34,13 @@ Frontmatter fields:
 | `version` | Three numbers, for example `1.0.0`. |
 | `use-when` | Trigger conditions. The agent loads the skill when one matches. |
 | `do-not-use-when` | Conditions where the agent must NOT load the skill. This stops misfires. |
+| `mcp` | Optional. Names the MCP server and tools the skill uses. A skill without it works exactly as before. |
+
+A skill that calls live tools names them in an `mcp` block:
+`server` names the MCP server, `tools` lists only the tools
+the skill actually calls, and `config` optionally names a leaf
+file holding an example client config for wiring the server
+up. See [Skills and MCP](Skills-and-MCP).
 
 Body rules:
 

@@ -17,24 +17,26 @@ Read the wiki in this order the first time. After that, use
    step-by-step guide.
 7. [Loading Rules](Loading-Rules): the protocol the agent
    follows when choosing.
-8. [Grafting Skills In](Grafting-Skills-In): adding a skill
+8. [Skills and MCP](Skills-and-MCP): how skills fit with MCP
+   servers, and the adapter that serves the tree over MCP.
+9. [Grafting Skills In](Grafting-Skills-In): adding a skill
    by copying a folder.
-9. [Pruning Skills](Pruning-Skills): removing a skill, and
-   when to do it.
-10. [Example Skills](Example-Skills): the skills that ship
+10. [Pruning Skills](Pruning-Skills): removing a skill, and
+    when to do it.
+11. [Example Skills](Example-Skills): the skills that ship
     with the tree.
-11. [The Validator](The-Validator): what
+12. [The Validator](The-Validator): what
     `tools/skill-check.py` checks and when to run it.
-12. [FAQ](FAQ): the questions that come up first.
-13. [Troubleshooting](Troubleshooting): what to do when
+13. [FAQ](FAQ): the questions that come up first.
+14. [Troubleshooting](Troubleshooting): what to do when
     something fails.
-14. [Glossary](Glossary): the terms, defined once.
-15. [Contributing](Contributing): how to add or fix a skill.
-16. [Roadmap](Roadmap): what might come next, and what will
+15. [Glossary](Glossary): the terms, defined once.
+16. [Contributing](Contributing): how to add or fix a skill.
+17. [Roadmap](Roadmap): what might come next, and what will
     not.
-17. [Reading Order](Reading-Order): this page.
-18. [Contents](Contents): every page, in one list.
-19. [Maintaining This Wiki](Maintaining-This-Wiki): how this
+18. [Reading Order](Reading-Order): this page.
+19. [Contents](Contents): every page, in one list.
+20. [Maintaining This Wiki](Maintaining-This-Wiki): how this
     wiki is published and edited.
 
 Next: [Contents](Contents)

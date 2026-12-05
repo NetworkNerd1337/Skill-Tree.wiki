@@ -14,6 +14,15 @@ No. A skill is text. The agent reads it and follows it. A leaf
 can be a script, but nothing in the tree executes on its own;
 the agent decides whether to run it.
 
+## Can a skill use MCP tools?
+
+Yes. A skill can name an MCP server and the tools it uses, in
+an optional `mcp` block in its frontmatter. The skill is the
+procedure; the server is the live capability the procedure
+calls. If the server is not connected, the agent says so and
+stops. It never invents the data the tools would have
+returned. See [Skills and MCP](Skills-and-MCP).
+
 ## Which agents does this work with?
 
 Any agent that can read files and follow written instructions.

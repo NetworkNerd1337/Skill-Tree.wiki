@@ -25,6 +25,7 @@ skill. Nothing else enters its context.
 | Branch | Skill | What it does |
 | --- | --- | --- |
 | networking | network-diagram | Draw a Mermaid network diagram from a description |
+| networking | network-inventory | Build a live inventory of devices and links from an MCP server |
 | operations | incident-report | Turn rough incident notes into a structured report |
 | engineering | code-review | Review a diff for correctness, security, and readability |
 | teaching | lab-author | Write a hands-on lab in the Breaking Prod formula |

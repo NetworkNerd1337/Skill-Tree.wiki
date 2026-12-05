@@ -16,9 +16,13 @@ load a skill. It runs in order, every time.
    one.** Say which skill you picked and why.
 5. **If no skill matches, say so and work without a skill.**
    Never improvise a skill.
-6. **Never load a leaf unless the body of the loaded skill tells
+6. **If the skill names MCP tools, confirm the server is
+   connected and the tools exist before following the skill's
+   steps.** If the server is not connected, say so and stop.
+   Do not improvise the data the tools would have returned.
+7. **Never load a leaf unless the body of the loaded skill tells
    you to.** Leaves are level 3 for a reason.
-7. **After using a skill, say which skill you used.** The user
+8. **After using a skill, say which skill you used.** The user
    should be able to check the choice.
 
 ## Why each rule exists
@@ -34,7 +38,11 @@ load a skill. It runs in order, every time.
 - Rule 5 is the honesty rule. An agent that invents a skill
   when none matches is worse than an agent that works without
   one, because the invented skill cannot be checked.
-- Rule 7 closes the loop. If the agent never says which skill
+- Rule 6 is the same honesty rule, for live data. An agent
+  that invents the devices an MCP server would have returned
+  is worse than an agent that says the server is not
+  connected, because the invented inventory cannot be checked.
+- Rule 8 closes the loop. If the agent never says which skill
   it used, nobody can tell whether the tree is working.
 
 ## What the user can check
@@ -46,4 +54,4 @@ the `do-not-use-when` list needs work. If it loaded nothing
 when a skill existed, the description or the `use-when` list
 needs work.
 
-Next: [Grafting Skills In](Grafting-Skills-In)
+Next: [Skills and MCP](Skills-and-MCP)
