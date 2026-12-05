@@ -2,11 +2,13 @@
 
 ## Why folders instead of more agents?
 
-One agent with a library of skills is easier to maintain,
-cheaper to run, and usually higher quality than a collection
-of specialized agents that each carry their own context and
-coordination overhead. The filesystem is something models
-already know how to use well.
+One agent with a library of skills is easier to maintain than
+a collection of specialized agents that each carry their own
+context and coordination overhead. In my own hands-on use it
+has also seemed cheaper to run, but that is a personal
+observation and not a benchmark, and your results may vary.
+The filesystem is something models already know how to use
+well.
 
 ## Does a skill run code by itself?
 

@@ -38,9 +38,13 @@ The trunk index is the only part that is always loaded: names
 and one-line descriptions, about 100 tokens per skill. A skill
 body loads only when the request matches it. The supporting
 files load only when the body points at them. A large tree
-costs almost nothing until a skill is actually used, and the
-agent's context stays small and focused on the job in front of
-it.
+should add little to the agent's context until a skill is
+actually used, so the context can stay small and focused on the
+job in front of it. That is the design intent. In my own
+hands-on use, in typical sessions, it has seemed to reduce token
+consumption moderately to significantly, but that is a personal
+observation and not a measured or reproducible benchmark. Your
+results may vary.
 
 ## What this is not
 
